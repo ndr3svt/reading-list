@@ -41,6 +41,7 @@ A public, growing collection of books, magazines, and reading references collect
 | *Technics and Time, 1* (related: technics & exteriorization) | Bernard Stiegler | [Exbodiment research (related): Stanford University Press, 1998](https://doi.org/10.1515/9781503616738) | 2026-12-13 |
 | *Nuevo elogio del imbécil* | Pino Aprile | [Gatopardo Ediciones](https://gatopardoediciones.es/libros/nuevo-elogio-del-imbecil/) | 2026-12-13 |
 | *The Power of Maybes* | Betti Marenko | [Bloomsbury Design Books](https://www.instagram.com/p/DgNunufRogy/) | 2026-12-13 |
+| *A Designer's Guide to Rogue Ethnography* | Michael Kaethler | [Perimeter Books](https://www.instagram.com/p/Dg4oSktlNSC/) / [Valiz](https://valiz.nl/en/publications/a-designers-guide-to-rogue-ethnography) | 2026-12-13 |
 
 ## Sources
 
@@ -49,3 +50,4 @@ A public, growing collection of books, magazines, and reading references collect
 - **2026-12-13** — Exbodiment research (requested directly): references on *exbodiment* / the *exbodied mind* — Irene Mittelberg's cognitive-semiotic gesture theory (2013 chapter and its handbook), David C. Krakauer's essay *Exbodiment: The Mind Made Matter* (arXiv 2024; first in *Return*, 2022), Brian Klaas's *Fluke* (2024) — plus related foundational books on gesture, material engagement, the extended mind and the exteriorization of technics (Streeck, Malafouris, Clark, Leroi-Gourhan, Stiegler).
 - **2026-12-13** — [Gatopardo Ediciones](https://gatopardoediciones.es/libros/nuevo-elogio-del-imbecil/): *Nuevo elogio del imbécil* (Pino Aprile, 2025; orig. *Il nuovo elogio dell'imbecile*, 2022)
 - **2026-12-13** — [Bloomsbury Design Books (`@bloomsburydesignbooks`)](https://www.instagram.com/p/DgNunufRogy/): *The Power of Maybes* (Betti Marenko)
+- **2026-12-13** — [Perimeter Books (`@perimeterbooks`)](https://www.instagram.com/p/Dg4oSktlNSC/): *A Designer's Guide to Rogue Ethnography* (Michael Kaethler, Valiz, 2026)
