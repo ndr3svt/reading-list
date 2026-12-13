@@ -30,8 +30,18 @@ A public, growing collection of books, magazines, and reading references collect
 | *Duty Free Art: Art in the Age of Planetary Civil War* | Hito Steyerl | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
 | *An Activist Neuro-Aesthetics Reader* | Warren Neidich (ed.) | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
 | *Exhibiting for Multiple Senses: Art and Curating for Sensory-Diverse Bodies* | Eva Fotiadi | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
+| *The Exbodied Mind: Cognitive-Semiotic Principles as Motivating Forces in Gesture* (book chapter) | Irene Mittelberg | [Exbodiment research: Mittelberg 2013, in *Body – Language – Communication* HSK 38.1](https://doi.org/10.1515/9783110261318.755) | 2026-12-13 |
+| *Body – Language – Communication: An International Handbook on Multimodality in Human Interaction*, Vol. 1 (HSK 38.1) | Cornelia Müller, Alan Cienki, Ellen Fricke, Silva H. Ladewig, David McNeill, Sedinha Tessendorf (eds.) | [Exbodiment research: edited volume containing Mittelberg's chapter](https://doi.org/10.1515/9783110261318) | 2026-12-13 |
+| *Fluke: Chance, Chaos, and Why Everything We Do Matters* | Brian Klaas | [Exbodiment research: discusses Krakauer's exbodiment; Scribner, 2024](https://www.simonandschuster.com/books/Fluke/Brian-Klaas/9781668006528) | 2026-12-13 |
+| *Exbodiment: The Mind Made Matter* (essay/preprint, not a book) | David C. Krakauer | [Exbodiment research: arXiv:2412.10957, 2024](https://arxiv.org/abs/2412.10957) | 2026-12-13 |
+| *Gesturecraft: The Manu-facture of Meaning* (related: gesture & material worlds) | Jürgen Streeck | [Exbodiment research (related): John Benjamins, 2009](https://doi.org/10.1075/gs.2) | 2026-12-13 |
+| *How Things Shape the Mind: A Theory of Material Engagement* (related: material engagement) | Lambros Malafouris | [Exbodiment research (related): MIT Press, 2013](https://mitpress.mit.edu/9780262019194/how-things-shape-the-mind/) | 2026-12-13 |
+| *Natural-Born Cyborgs: Minds, Technologies, and the Future of Human Intelligence* (related: extended mind) | Andy Clark | [Exbodiment research (related): Oxford University Press, 2003](https://books.google.com/books/about/Natural_born_Cyborgs.html?id=8JXaK3sREXQC) | 2026-12-13 |
+| *Gesture and Speech* (related: exteriorization of memory & technics) | André Leroi-Gourhan | [Exbodiment research (related): MIT Press, trans. 1993](https://mitpress.mit.edu/9780262515429/gesture-and-speech/) | 2026-12-13 |
+| *Technics and Time, 1* (related: technics & exteriorization) | Bernard Stiegler | [Exbodiment research (related): Stanford University Press, 1998](https://doi.org/10.1515/9781503616738) | 2026-12-13 |
 
 ## Sources
 
 - **2026-12-13** — [PUNCH Bucharest (`@punch.bucharest`)](https://www.instagram.com/p/Dgzz8VXJaex/): "stack on our digital present"
 - **2026-12-13** — [Call for Curators (`@call_for_curators`)](https://www.instagram.com/p/Dg0HevyFaVk/): "CFC LIBRARY: 5 Readings on Curating and the Politics of Attention"
+- **2026-12-13** — Exbodiment research (requested directly): references on *exbodiment* / the *exbodied mind* — Irene Mittelberg's cognitive-semiotic gesture theory (2013 chapter and its handbook), David C. Krakauer's essay *Exbodiment: The Mind Made Matter* (arXiv 2024; first in *Return*, 2022), Brian Klaas's *Fluke* (2024) — plus related foundational books on gesture, material engagement, the extended mind and the exteriorization of technics (Streeck, Malafouris, Clark, Leroi-Gourhan, Stiegler).
