@@ -39,9 +39,11 @@ A public, growing collection of books, magazines, and reading references collect
 | *Natural-Born Cyborgs: Minds, Technologies, and the Future of Human Intelligence* (related: extended mind) | Andy Clark | [Exbodiment research (related): Oxford University Press, 2003](https://books.google.com/books/about/Natural_born_Cyborgs.html?id=8JXaK3sREXQC) | 2026-12-13 |
 | *Gesture and Speech* (related: exteriorization of memory & technics) | André Leroi-Gourhan | [Exbodiment research (related): MIT Press, trans. 1993](https://mitpress.mit.edu/9780262515429/gesture-and-speech/) | 2026-12-13 |
 | *Technics and Time, 1* (related: technics & exteriorization) | Bernard Stiegler | [Exbodiment research (related): Stanford University Press, 1998](https://doi.org/10.1515/9781503616738) | 2026-12-13 |
+| *Nuevo elogio del imbécil* | Pino Aprile | [Gatopardo Ediciones](https://gatopardoediciones.es/libros/nuevo-elogio-del-imbecil/) | 2026-12-13 |
 
 ## Sources
 
 - **2026-12-13** — [PUNCH Bucharest (`@punch.bucharest`)](https://www.instagram.com/p/Dgzz8VXJaex/): "stack on our digital present"
 - **2026-12-13** — [Call for Curators (`@call_for_curators`)](https://www.instagram.com/p/Dg0HevyFaVk/): "CFC LIBRARY: 5 Readings on Curating and the Politics of Attention"
 - **2026-12-13** — Exbodiment research (requested directly): references on *exbodiment* / the *exbodied mind* — Irene Mittelberg's cognitive-semiotic gesture theory (2013 chapter and its handbook), David C. Krakauer's essay *Exbodiment: The Mind Made Matter* (arXiv 2024; first in *Return*, 2022), Brian Klaas's *Fluke* (2024) — plus related foundational books on gesture, material engagement, the extended mind and the exteriorization of technics (Streeck, Malafouris, Clark, Leroi-Gourhan, Stiegler).
+- **2026-12-13** — [Gatopardo Ediciones](https://gatopardoediciones.es/libros/nuevo-elogio-del-imbecil/): *Nuevo elogio del imbécil* (Pino Aprile, 2025; orig. *Il nuovo elogio dell'imbecile*, 2022)
