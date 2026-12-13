@@ -25,7 +25,13 @@ A public, growing collection of books, magazines, and reading references collect
 | *Intersubjectivity IV - Network Affect* | — | [PUNCH Bucharest](https://www.instagram.com/p/Dgzz8VXJaex/) | 2026-12-13 |
 | *Spike 77: Field Guide to AI* | Spike Art Magazine | [PUNCH Bucharest](https://www.instagram.com/p/Dgzz8VXJaex/) | 2026-12-13 |
 | *Spike 87: Everything's Computer* | Spike Art Magazine | [PUNCH Bucharest](https://www.instagram.com/p/Dgzz8VXJaex/) | 2026-12-13 |
+| *Disordered Attention: How We Look at Art and Performance Today* | Claire Bishop | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
+| *Quantum Listening* | Pauline Oliveros | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
+| *Duty Free Art: Art in the Age of Planetary Civil War* | Hito Steyerl | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
+| *An Activist Neuro-Aesthetics Reader* | Warren Neidich (ed.) | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
+| *Exhibiting for Multiple Senses: Art and Curating for Sensory-Diverse Bodies* | Eva Fotiadi | [Call for Curators](https://www.instagram.com/p/Dg0HevyFaVk/) | 2026-12-13 |
 
 ## Sources
 
 - **2026-12-13** — [PUNCH Bucharest (`@punch.bucharest`)](https://www.instagram.com/p/Dgzz8VXJaex/): "stack on our digital present"
+- **2026-12-13** — [Call for Curators (`@call_for_curators`)](https://www.instagram.com/p/Dg0HevyFaVk/): "CFC LIBRARY: 5 Readings on Curating and the Politics of Attention"
