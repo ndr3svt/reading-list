@@ -42,6 +42,7 @@ A public, growing collection of books, magazines, and reading references collect
 | *Nuevo elogio del imbécil* | Pino Aprile | [Gatopardo Ediciones](https://gatopardoediciones.es/libros/nuevo-elogio-del-imbecil/) | 2026-12-13 |
 | *The Power of Maybes* | Betti Marenko | [Bloomsbury Design Books](https://www.instagram.com/p/DgNunufRogy/) | 2026-12-13 |
 | *A Designer's Guide to Rogue Ethnography* | Michael Kaethler | [Perimeter Books](https://www.instagram.com/p/Dg4oSktlNSC/) / [Valiz](https://valiz.nl/en/publications/a-designers-guide-to-rogue-ethnography) | 2026-12-13 |
+| *Unruly Matter: Strategies for Designing and Fabricating with Whole Trees* | Thomas Pearce (ed.) | [Perimeter Books](https://www.instagram.com/p/Dg1suLeFPjR/) / [Spector Books](https://www.spectorbooks.com/book/unruly-matter) | 2026-12-14 |
 
 ## Sources
 
@@ -51,3 +52,4 @@ A public, growing collection of books, magazines, and reading references collect
 - **2026-12-13** — [Gatopardo Ediciones](https://gatopardoediciones.es/libros/nuevo-elogio-del-imbecil/): *Nuevo elogio del imbécil* (Pino Aprile, 2025; orig. *Il nuovo elogio dell'imbecile*, 2022)
 - **2026-12-13** — [Bloomsbury Design Books (`@bloomsburydesignbooks`)](https://www.instagram.com/p/DgNunufRogy/): *The Power of Maybes* (Betti Marenko)
 - **2026-12-13** — [Perimeter Books (`@perimeterbooks`)](https://www.instagram.com/p/Dg4oSktlNSC/): *A Designer's Guide to Rogue Ethnography* (Michael Kaethler, Valiz, 2026)
+- **2026-12-14** — [Perimeter Books (`@perimeterbooks`)](https://www.instagram.com/p/Dg1suLeFPjR/): *Unruly Matter: Strategies for Designing and Fabricating with Whole Trees* (Thomas Pearce (ed.), Spector Books, 2026)
