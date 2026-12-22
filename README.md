@@ -44,6 +44,22 @@ A public, growing collection of books, magazines, and reading references collect
 | *A Designer's Guide to Rogue Ethnography* | Michael Kaethler | [Perimeter Books](https://www.instagram.com/p/Dg4oSktlNSC/) / [Valiz](https://valiz.nl/en/publications/a-designers-guide-to-rogue-ethnography) | 2026-12-13 |
 | *Unruly Matter: Strategies for Designing and Fabricating with Whole Trees* | Thomas Pearce (ed.) | [Perimeter Books](https://www.instagram.com/p/Dg1suLeFPjR/) / [Spector Books](https://www.spectorbooks.com/book/unruly-matter) | 2026-12-14 |
 | *Mark Fisher: Los espectros del tardocapitalismo* | Germán Cano | [Peligrosas Ediciones](https://www.instagram.com/p/DgwD1nGgs9J/) / [Gedisa](https://www.casadellibro.com/libro-mark-fisher-los-espectros-del-tardocapitalismo/9788419406002/13455779) | 2026-12-17 |
+| *Propiedad Privada* | Reynaldo Rivera | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Lee & Elaine* | Ann Rower | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Thinking Gaza* | Franco "Bifo" Berardi | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Offenses* | Constance Debré | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Tosquelles: Healing Institutions* | Joana Masó (ed.) | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *An Archive* | Mathieu Lindon | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *ATTA* | Jarett Kobek | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Foam* | Kate Zambreno | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Bastards* | Nate Lippens | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *The Shadow of the Object* | Chloe Aridjis | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Secret Daughter* | Veronica Gonzalez Peña | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Two Women* | Jacqueline Rose | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Disperate Action / Desperate Action* | Chris Kraus | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *To Pass Final Judgement on God* | Antonin Artaud | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Desert Islands* | Semiotext(e) | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
+| *Animal Shelter, Issue 6* | Semiotext(e) | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
 
 ## Sources
 
@@ -55,3 +71,4 @@ A public, growing collection of books, magazines, and reading references collect
 - **2026-12-13** — [Perimeter Books (`@perimeterbooks`)](https://www.instagram.com/p/Dg4oSktlNSC/): *A Designer's Guide to Rogue Ethnography* (Michael Kaethler, Valiz, 2026)
 - **2026-12-14** — [Perimeter Books (`@perimeterbooks`)](https://www.instagram.com/p/Dg1suLeFPjR/): *Unruly Matter: Strategies for Designing and Fabricating with Whole Trees* (Thomas Pearce (ed.), Spector Books, 2026)
 - **2026-12-17** — [Peligrosas Ediciones (`@peligrosas.ediciones`)](https://www.instagram.com/p/DgwD1nGgs9J/): *Mark Fisher: Los espectros del tardocapitalismo* (Germán Cano, Gedisa, colección Pensamiento Político Posfundacional, 2023)
+- **2026-12-22** — [Semiotext(e) (`@semiotexte`)](https://www.instagram.com/p/DhOgRmUGMPr/): 2026 recap — 13 books published plus 3 ICA LA bookshelf residency publications
