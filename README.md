@@ -61,6 +61,7 @@ A public, growing collection of books, magazines, and reading references collect
 | *Desert Islands* | Semiotext(e) | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
 | *Animal Shelter, Issue 6* | Semiotext(e) | [Semiotext(e)](https://www.instagram.com/p/DhOgRmUGMPr/) | 2026-12-22 |
 | *El Vivo* | Anna Starobinets | [El Cultural](https://www.instagram.com/p/Dgevd2yjR5e/) | 2026-12-23 |
+| *Doing Design with Kids* | Loredana Bontempi (ed.) | [Set Margins](https://www.instagram.com/p/DhM3Q4mmniW/) | 2026-12-23 |
 
 ## Sources
 
@@ -74,3 +75,4 @@ A public, growing collection of books, magazines, and reading references collect
 - **2026-12-17** — [Peligrosas Ediciones (`@peligrosas.ediciones`)](https://www.instagram.com/p/DgwD1nGgs9J/): *Mark Fisher: Los espectros del tardocapitalismo* (Germán Cano, Gedisa, colección Pensamiento Político Posfundacional, 2023)
 - **2026-12-22** — [Semiotext(e) (`@semiotexte`)](https://www.instagram.com/p/DhOgRmUGMPr/): 2026 recap — 13 books published plus 3 ICA LA bookshelf residency publications
 - **2026-12-23** — [El Cultural (`@el_cultural`)](https://www.instagram.com/p/Dgevd2yjR5e/): entrevista a Anna Starobinets por la reedición de *El Vivo* (Impedimenta)
+- **2026-12-23** — [Set Margins (`@setmargins`)](https://www.instagram.com/p/DhM3Q4mmniW/): reimpresión de *Doing Design with Kids* de Loredana Bontempi (Set Margins, Eindhoven)
